@@ -18,12 +18,12 @@ import qrcode
 
 website_link = 'Your_website_link_here'
 
-# Create QRCode object, customize as needed
+### Create QRCode object, customize as needed
 qr = qrcode.QRCode(version = 1, box_size = 5, border = 5)
 qr.add_data(website_link)
 qr.make()
 
-# Generate image, set colors
+### Generate image, set colors
 img = qr.make_image(fill_color = 'black', back_color = 'white')
 img.save('Your_qr.png')
 
