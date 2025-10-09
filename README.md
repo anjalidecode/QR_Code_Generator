@@ -36,7 +36,6 @@ img.save('Your_qr.png')
 5. Your QR code image (`Your_qr.png`) will appear in your folder 🖼️
 
 ## 💡 Tips & Tricks
-- Accept input from users with the `input()` function 📝  
 - Try new colors and border sizes 🎨  
 - Generate multiple QR codes easily 🎉  
 
